@@ -1,4 +1,4 @@
-"""One-line Yelp review, written by the instant noodles about their eater."""
+"""The instant noodles review their eater: one line, four stars, no mercy."""
 
 import os
 
